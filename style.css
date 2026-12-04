@@ -19,3 +19,6 @@ footer { text-align: center; margin-top: 40px; color: var(--muted); }
 .muted { color: var(--muted); }
 ul { padding-left: 1.2em; }
 li { margin: 0.4em 0; }
+.button { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; padding: 14px 28px; border-radius: 999px; }
+ol { padding-left: 1.4em; }
+ol li { margin: 0.5em 0; }
