@@ -14,7 +14,7 @@
 <p><a href="index.html">← Zone Rivals</a></p>
 <p class="muted">This is a translation for your convenience. The German version is legally binding.</p>
 <h1>Privacy Policy</h1>
-<p class="muted">As of: 06.12.2026 · Version 5</p>
+<p class="muted">As of: 07.12.2026 · Version 6</p>
 
 <h2>1. Controller</h2>
 <p>The controller of the processing is Stefan Kaufmann, Vienna, Austria (operator of Zone Rivals, see <a href="imprint.html">Imprint</a>).<br>
@@ -24,7 +24,7 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <h2>2. In short</h2>
 <ul>
 <li>Zone Rivals needs your location: once when you open it, so that the map starts where you are, and while you are recording an activity.</li>
-<li>The beginning and end of every route are cut off in the app before anything goes to the server, so that nobody can see where you live.</li>
+<li>For traces, the app cuts off the beginning and end at random before anything goes to the server, so that nobody can see where you live. A loop counts as a whole area and is publicly visible: do not start it right outside your home if nobody should see that.</li>
 <li>Strangers see you anonymously by default. Posts are seen only by your friends. There is no live location: nobody sees where you are right now.</li>
 <li>No advertising, no ad tracking, no analytics tools, no sale of data.</li>
 <li>Data is stored in the EU (Frankfurt).</li>
@@ -33,7 +33,7 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <h2>3. Which data we process and for what purpose</h2>
 
 <h3>a) Account and login</h3>
-<p>On first launch, the app creates an account with a random identifier. If you secure it, we store your e-mail address, and when you sign in with Google, additionally the Google identifier of your account [from app version 1.0.1]. We store passwords only in encrypted form (as a hash). Purpose: login and recovery of your account.<br>
+<p>On first launch, the app creates an account with a random identifier. If you secure it, we store your e-mail address, and when you sign in with Google, additionally the Google identifier of your account [from app version 1.0.1]. Your name and profile picture, which Google sends along at sign-in, are removed within 24 hours at the latest. We store passwords only in encrypted form (as a hash). Purpose: login and recovery of your account.<br>
 <i>Legal basis:</i> Contract (Art. 6 (1) (b) GDPR).</p>
 
 <h3>b) Profile</h3>
@@ -41,8 +41,8 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <i>Legal basis:</i> Contract (lit. b).</p>
 
 <h3>c) Location and recordings</h3>
-<p><b>When you open the app</b>, it requests your current location once. It uses it to show the map at your location and to load the zones nearby. Only a map section rounded to about 1 km goes to our server for this; we do not store it. For the country (the “Country” leaderboard), the app asks your phone's location service for the country code (on Android usually via Google). If you decline location access, the map shows an overview of Europe (with the zones around Vienna) and the game still works; you will not be able to record, however.</p>
-<p>Only while you are recording an activity does the app read GPS points with time, accuracy and altitude; when recording with the screen locked, a visible notification runs for this purpose. Outside of a recording, the app never reads your location in the background. The complete recording stays on your phone. Only the parts that result in a zone (loops and traces) go to the server, without beginning and end. From this we calculate your zones, areas and leaderboards and automatically check whether a route is plausible (e.g. not too fast); implausible routes are not counted. This check has no legal effect for you.<br>
+<p><b>When you open the app</b>, it requests your current location once. It uses it to show the map at your location and to load the zones nearby. Only a map section rounded to about 1 km goes to our server for this; we do not store it. The same applies to the radius leaderboard and the Arena (“Nearby”). For the country (the “Country” leaderboard) and for the district crowns, the app asks your phone's location service for the country code or the district name (on Android usually via Google). Only a point rounded to about 1 km is sent, no name and no route; the result stays on your phone. If you decline location access, the map shows an overview of Europe (with the zones around Vienna) and the game still works; you will not be able to record, however.</p>
+<p>Only while you are recording an activity does the app read GPS points with time, accuracy and altitude; when recording with the screen locked, a visible notification runs for this purpose. Outside of a recording, the app never reads your location in the background. The complete recording stays on your phone. Only the parts that result in a zone (loops and traces) go to the server; for traces without beginning and end. A loop goes to the server as a whole area, even if it starts at your front door. From this we calculate your zones, areas and leaderboards and automatically check whether a route is plausible (e.g. not too fast); implausible routes are not counted. This check has no legal effect for you.<br>
 <i>Legal basis:</i> Contract (lit. b), because without location there is no game. You additionally allow access to your location in your phone's settings and can withdraw it there at any time.</p>
 
 <h3>d) Group runs (voluntary)</h3>
@@ -77,7 +77,7 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <p>Your complete recordings and the list “My activities” (including workouts taken over from Health Connect and GPX files), explored map tiles, settings and, if the app crashes, a technical error report. The error report is shown to you at the next start and is shared only if you pass it on yourself or send it to us.</p>
 
 <h3>l) Technical data</h3>
-<p>Every connection to our servers and service providers generates technical data (IP address, time, app version, device type). It serves only operation and security and is deleted automatically by the service providers after a short time. We also store the day on which you last opened the app (updated at most once a day). We use it to delete accounts that have not been used for a long time (see 7).<br>
+<p>Every connection to our servers and service providers generates technical data (IP address, time, app version, device type). It serves only operation and security and is deleted automatically by the service providers after a short time; the sign-in log with IP address at Supabase after 30 days. We also store the day on which you last opened the app (updated at most once a day). We use it to delete accounts that have not been used for a long time (see 7).<br>
 <i>Legal basis:</i> Legitimate interest in secure operation (lit. f) and, for the day of last use, our obligation of storage limitation (Art. 5 (1) (e) GDPR).</p>
 
 <h3>m) Notifications (voluntary) [from app version 1.0.2]</h3>
@@ -94,7 +94,7 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 </ul>
 
 <h2>5. Service providers and recipients</h2>
-<p>We pass on your data only to service providers who process it on our behalf and according to our instructions (processors), or to whom you send it yourself:</p>
+<p>Some services process data on our behalf and according to our instructions (processors: Supabase, Expo). Others are responsible themselves when you use them (Google for maps, Play Store, Google sign-in, notifications and the location service; Garmin if you connect Garmin; Google Mail for e-mails to kontakt@zonerivals.com):</p>
 <ul>
 <li><b>Supabase</b> (Supabase Inc., USA): database, login, file storage. Storage location: EU (Frankfurt, eu-central-1). The data processing agreement (Art. 28 GDPR) is part of Supabase's terms of use.</li>
 <li><b>Google Maps</b> (Google Ireland Ltd. / Google LLC): map display. Your phone loads map images directly from Google; Google thereby receives technical data such as the IP address and the displayed map section. Google itself is responsible for this data.</li>
@@ -121,11 +121,14 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <ul>
 <li>Routes of conquests: 30 days, after which only the zone area remains.</li>
 <li>Zones: as long as they belong to you; without a new loop they fade and disappear after 30 days.</li>
-<li>Garmin activities: GPS points until they are taken over in the app, at most 2 days (then deleted automatically); the note without route until your account is deleted.</li>
+<li>Garmin activities: GPS points until they are taken over in the app, at most 2 days (then deleted automatically); the note without route (which activity was already counted) 7 days.</li>
+<li>Group runs (who ran with whom): 30 days.</li>
+<li>Duels: 12 months.</li>
+<li>Messages from us (e.g. the outcome of a report): 12 months after you have read them.</li>
 <li>Reports: until the review is completed and afterwards for 12 months, in order to be able to detect repeated violations; then deleted automatically.</li>
 <li>Record of your consents and of your agreement to the Terms of Use (account identifier, type, version, time; without names, e-mail address or routes): as long as your account exists and afterwards for 3 years, so that in the event of a dispute we can prove that you agreed (usual limitation period; legal basis: legitimate interest in defending against legal claims, Art. 6 (1) (f) and Art. 17 (3) (e) GDPR); then deleted automatically.</li>
 <li>Push token: until you turn notifications off or do not open the app for 90 days.</li>
-<li><b>Unused accounts:</b> If you have not used Zone Rivals for 24 months (not opened the app and not signed in), we delete your account automatically, just like “Delete account”. If you own a clan, the member who has been in it longest takes it over first.</li>
+<li><b>Unused accounts:</b> If you have not used Zone Rivals for 24 months (not opened the app, not signed in and no loop counted), we delete your account automatically, just like “Delete account”. Accounts linked to Garmin are deleted by hand after signing out of Garmin. If you own a clan, the member who has been in it longest takes it over first.</li>
 <li>Everything else (account, profile, friends, posts etc.): until you delete it or delete your account.</li>
 </ul>
 <p>You can delete your account at any time in the app under Settings → Account → “Delete account”. This removes your profile, profile picture, zones, routes, posts, comments, reactions, friendships and the Garmin connection. Without the app: <a href="delete-account.html">Delete account</a>.</p>
@@ -134,7 +137,6 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <li><b>Record of your consents and of your agreement to the Terms of Use:</b> 3 years (see above).</li>
 <li><b>Reports you submitted or that concern you:</b> up to 12 months after the decision, without a link to your account. Reason: proof of moderation under the Digital Services Act.</li>
 <li><b>Feedback you sent:</b> up to 12 months after receipt.</li>
-<li><b>Conquests:</b> Whoever conquered area from you still sees in their list, for up to 62 days, that area was conquered. Your name no longer appears there.</li>
 <li><b>E-mails you wrote to us:</b> until the request is resolved, at most 12 months.</li>
 <li>Backup copies at the host (Supabase) are overwritten automatically according to the host's retention periods.</li>
 </ul>
