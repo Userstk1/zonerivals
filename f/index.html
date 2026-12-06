@@ -11,6 +11,7 @@
 <link rel="alternate" hreflang="en" href="https://zonerivals.com/en/f/">
 </head>
 <body>
+<nav class="lang" aria-label="Sprache"><a href="./" hreflang="de" lang="de" title="Deutsch" aria-current="page">DE</a><a href="../en/f/" hreflang="en" lang="en" title="English">EN</a></nav>
 <main>
 <header class="hero">
   <img src="../icon.png" alt="" width="96" height="96">
@@ -43,5 +44,6 @@
     document.getElementById('lang').href = '../en/f/?c=' + encodeURIComponent(code);
   }
 </script>
+<script>document.querySelectorAll(".lang a").forEach(function(a){a.href+=location.search;});</script>
 </body>
 </html>
