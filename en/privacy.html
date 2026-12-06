@@ -13,7 +13,7 @@
 <p><a href="index.html">← Zone Rivals</a></p>
 <p class="muted">This is a translation for your convenience. The German version is legally binding.</p>
 <h1>Privacy Policy</h1>
-<p class="muted">As of: 06.12.2026 · Version 4</p>
+<p class="muted">As of: 06.12.2026 · Version 5</p>
 
 <h2>1. Controller</h2>
 <p>The controller of the processing is Stefan Kaufmann, Vienna, Austria (operator of Zone Rivals, see <a href="imprint.html">Imprint</a>).<br>
@@ -61,11 +61,11 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <i>Legal basis:</i> Consent (lit. a), which you give before the first connection; for this we store only the record (version and time).</p>
 
 <h3>h) Reporting and blocking</h3>
-<p>If you report content or a player, we store the report (reason, your note, who reported, who was reported, a copy of the reported text) and review it by hand. If you block someone, we store this so that you no longer see each other.<br>
+<p>If you report content or a player, we store the report (reason, your note, who reported, who was reported, a copy of the reported text) and review it by hand. If you block someone, we store this so that you no longer see each other. If we suspend your account, you see the statement of reasons in the app. If you secured your account with an e-mail address, we also send it there (Art. 17 Digital Services Act).<br>
 <i>Legal basis:</i> Legitimate interest in a safe game (lit. f) and legal obligations as a provider (lit. c, Digital Services Act).</p>
 
 <h3>i) Feedback</h3>
-<p>If you send feedback via “Send feedback”, we store your text, the type (bug, idea, other), app version, Android version and phone model and, only if you tick the box, the app's most recent technical error report. Purpose: fixing bugs and improving the app. Feedback is deleted automatically 12 months after receipt.<br>
+<p>If you send feedback via “Send feedback”, we store your text, the type (bug, idea, other), app version, Android version and phone model and, only if you tick the box, the app's most recent technical error report. If the app crashes, you can send us the error report from the crash screen with “Send to developer”; it is then stored like feedback. Purpose: fixing bugs and improving the app. Feedback is deleted automatically 12 months after receipt.<br>
 <i>Legal basis:</i> Legitimate interest in a functioning app (lit. f).</p>
 
 <h3>j) Test phase</h3>
@@ -73,11 +73,15 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <i>Legal basis:</i> Your request or contract (lit. b).</p>
 
 <h3>k) What stays only on your phone</h3>
-<p>Your complete recordings and the list “My activities” (including workouts taken over from Health Connect and GPX files), explored map tiles, settings and, if the app crashes, a technical error report. The error report is shown to you at the next start and is shared only if you pass it on yourself.</p>
+<p>Your complete recordings and the list “My activities” (including workouts taken over from Health Connect and GPX files), explored map tiles, settings and, if the app crashes, a technical error report. The error report is shown to you at the next start and is shared only if you pass it on yourself or send it to us.</p>
 
 <h3>l) Technical data</h3>
-<p>Every connection to our servers and service providers generates technical data (IP address, time, app version, device type). It serves only operation and security and is deleted automatically by the service providers after a short time.<br>
-<i>Legal basis:</i> Legitimate interest in secure operation (lit. f).</p>
+<p>Every connection to our servers and service providers generates technical data (IP address, time, app version, device type). It serves only operation and security and is deleted automatically by the service providers after a short time. We also store the day on which you last opened the app (updated at most once a day). We use it to delete accounts that have not been used for a long time (see 7).<br>
+<i>Legal basis:</i> Legitimate interest in secure operation (lit. f) and, for the day of last use, our obligation of storage limitation (Art. 5 (1) (e) GDPR).</p>
+
+<h3>m) Notifications (voluntary) [from app version 1.0.2]</h3>
+<p>If you turn on notifications about attacks on your zones in the app (Settings → Notifications) and allow them on your phone, we store your phone's push token (an identifier used to deliver messages to exactly this device), the app language and the time. If someone captures area from you, we send you a message at the earliest 30 minutes later with the size of the area and the sport. It does not contain the other player's name or the place. If the capture is older than 2 hours, we no longer send anything. The message goes through Expo's push service to Google's notification service (Firebase Cloud Messaging), which delivers it to your phone. Both receive the token and the text of the message. If you turn notifications off in the app, we delete the token immediately. If you forbid notifications in your phone's settings, the app deletes the token the next time you open it. We automatically delete tokens of phones on which the app has not been opened for 90 days.<br>
+<i>Legal basis:</i> Consent (lit. a), which you give by turning them on. You withdraw it at any time by turning them off.</p>
 
 <h2>4. Who sees what</h2>
 <ul>
@@ -94,7 +98,8 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <li><b>Supabase</b> (Supabase Inc., USA): database, login, file storage. Storage location: EU (Frankfurt, eu-central-1). The data processing agreement (Art. 28 GDPR) is part of Supabase's terms of use.</li>
 <li><b>Google Maps</b> (Google Ireland Ltd. / Google LLC): map display. Your phone loads map images directly from Google; Google thereby receives technical data such as the IP address and the displayed map section. Google itself is responsible for this data.</li>
 <li><b>Google</b>: sign-in with Google, only if you use it [from app version 1.0.1].</li>
-<li><b>Expo</b> (650 Industries Inc., USA): delivery of app updates; technical data such as the IP address, device type and app version are transmitted in the process.</li>
+<li><b>Google Firebase Cloud Messaging</b> (Google Ireland Ltd. / Google LLC): delivery of notifications to Android phones, only if you turn them on [from app version 1.0.2].</li>
+<li><b>Expo</b> (650 Industries Inc., USA): delivery of app updates; technical data such as the IP address, device type and app version are transmitted in the process. If you turn on notifications, also the delivery of the messages (see 3 m) [from app version 1.0.2].</li>
 <li><b>Garmin</b> (Garmin Ltd. and subsidiaries): only if you connect your Garmin account.</li>
 <li><b>Google Play</b>: installation and crash statistics of the app according to the settings of your phone; Google itself is responsible for this.</li>
 <li><b>E-mail to us</b>: messages to kontakt@zonerivals.com are forwarded via Cloudflare (Cloudflare Inc., USA) to a mailbox at Google (Gmail).</li>
@@ -118,6 +123,8 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 <li>Garmin activities: GPS points until they are taken over in the app, at most 2 days (then deleted automatically); the note without route until your account is deleted.</li>
 <li>Reports: until the review is completed and afterwards for 12 months, in order to be able to detect repeated violations; then deleted automatically.</li>
 <li>Record of your consents and of your agreement to the Terms of Use (account identifier, type, version, time; without names, e-mail address or routes): as long as your account exists and afterwards for 3 years, so that in the event of a dispute we can prove that you agreed (usual limitation period; legal basis: legitimate interest in defending against legal claims, Art. 6 (1) (f) and Art. 17 (3) (e) GDPR); then deleted automatically.</li>
+<li>Push token: until you turn notifications off or do not open the app for 90 days.</li>
+<li><b>Unused accounts:</b> If you have not used Zone Rivals for 24 months (not opened the app and not signed in), we delete your account automatically, just like “Delete account”. If you own a clan, the member who has been in it longest takes it over first.</li>
 <li>Everything else (account, profile, friends, posts etc.): until you delete it or delete your account.</li>
 </ul>
 <p>You can delete your account at any time in the app under Settings → Account → “Delete account”. This removes your profile, profile picture, zones, routes, posts, comments, reactions, friendships and the Garmin connection. Without the app: <a href="delete-account.html">Delete account</a>.</p>
@@ -136,6 +143,7 @@ E-mail for all data protection questions: <a href="mailto:kontakt@zonerivals.com
 
 <h2>9. Your rights</h2>
 <p>You have the right to access, rectification, erasure, restriction of processing and data portability. You can withdraw consents at any time in the app or by e-mail; what has happened until then remains lawful. To do so, write to us at <a href="mailto:kontakt@zonerivals.com">kontakt@zonerivals.com</a>; we will reply within one month.</p>
+<p>You can get a copy of your data yourself in the app: Settings → Legal → “Download my data”. The app creates a machine-readable file (JSON) with everything we store about you on the server and the data that is only on your phone (“My activities”, explored map tiles). The file is created on your phone. You decide where to save it or whom to send it to. You can still request access by e-mail.</p>
 <p style="border-left:4px solid var(--accent);padding:8px 12px;background:var(--surface);border-radius:4px"><b>Your right to object:</b> If we process data on the basis of our legitimate interest (lit. f), for example for secure operation, prevention of abuse or proof of your consents, you can object to this at any time on grounds relating to your particular situation. To do so, write to <a href="mailto:kontakt@zonerivals.com">kontakt@zonerivals.com</a>.</p>
 <p>You can also lodge a complaint with a data protection authority, in Austria with the Datenschutzbehörde (Austrian Data Protection Authority), Barichgasse 40–42, 1030 Vienna, <a href="https://www.dsb.gv.at">dsb.gv.at</a>.</p>
 
