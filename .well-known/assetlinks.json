@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "at.zonerivals.app",
+      "sha256_cert_fingerprints": [
+        "9F:DB:10:D5:11:30:14:5F:B3:B3:83:20:2D:BC:07:D8:80:E5:74:16:6E:5E:C8:B7:09:0E:18:8D:3C:25:7F:11"
+      ]
+    }
+  }
+]
